@@ -182,10 +182,10 @@ code{font:inherit;font-weight:800;direction:ltr;unicode-bidi:isolate;white-space
 .init .last{background:var(--dark);color:#fff;border-radius:18px;border:0;margin-top:14px} .init .last span{background:var(--gold);color:var(--ink)}
 
 /* matrix */
-.mx{display:grid;grid-template-columns:120px 1fr 1fr;grid-template-rows:auto 330px 170px;gap:14px;margin-top:14px;width:100%}
+.mx{display:grid;grid-template-columns:120px 1fr 1fr;grid-template-rows:auto 345px 160px;gap:14px;margin-top:14px;width:100%}
 .ax{font-size:27px;font-weight:800;text-align:center;color:var(--ink2)} .ay{font-size:27px;font-weight:800;color:var(--ink2);display:flex;align-items:center;line-height:1.2}
 .qd{border-radius:20px;padding:24px 32px;background:#fff;box-shadow:var(--sh)} .qd li{font-size:30px;font-weight:700;line-height:1.25;padding:8px 0}
-.qd.best{background:var(--dark);color:#fff} .qd.low{background:#E6ECE3;box-shadow:none} .qd.low li{font-weight:500;color:var(--ink2);font-size:28px}
+.qd.best{background:var(--dark);color:#fff}.qd.best li{padding:5px 0} .qd.low{background:#E6ECE3;box-shadow:none} .qd.low li{font-weight:500;color:var(--ink2);font-size:28px}
 .ask{font-size:20px;font-weight:700;background:var(--gold);color:var(--ink);border-radius:999px;padding:3px 14px;margin-inline-start:10px;white-space:nowrap}
 
 .prog{position:fixed;inset:auto 0 0;height:4px;background:var(--line);z-index:9} .prog i{display:block;height:100%;width:0;background:var(--red);transition:width .4s var(--out)}
@@ -486,8 +486,8 @@ body.menu #menu{display:block}
   <div class="mx">
     <span></span><span class="ax f" data-f="1">מעט טרחה</span><span class="ax f" data-f="1">יותר טרחה</span>
     <span class="ay f" data-f="1">השפעה גבוהה</span>
-    <ul class="qd best f" data-f="1"><li>שיחה חדשה לכל משימה</li><li><code>/rewind</code> במקום "לא, התכוונתי"</li><li>בוחרים מודל בתחילת השיחה</li><li>מכניסים רק את מה שצריך</li><li>Apply בהודעת הדחיסה</li></ul>
-    <ul class="qd f" data-f="2"><li><code>/compact focus</code> בסוף כל שלב <span class="ask">מה דעתכם?</span></li><li>סיכום מצב לפני שסוגרים שיחה</li><li>CLAUDE.md קצר, והשאר ב-skills</li></ul>
+    <ul class="qd best f" data-f="1"><li>שיחה חדשה לכל משימה</li><li><code>/rewind</code> במקום "לא, התכוונתי"</li><li>בוחרים מודל בתחילת השיחה</li><li>מכניסים רק את מה שצריך</li><li>Apply בהודעת הדחיסה</li><li>סיכום מצב לפני שסוגרים שיחה</li></ul>
+    <ul class="qd f" data-f="2"><li><code>/compact focus</code> בסוף כל שלב <span class="ask">מה דעתכם?</span></li><li>CLAUDE.md קצר, והשאר ב-skills</li></ul>
     <span class="ay f" data-f="1">השפעה נמוכה</span>
     <ul class="qd low f" data-f="3"><li>ניקוי חד-פעמי של חיבורים <span class="ask">מה דעתכם?</span></li><li>לכבות skills כפולים</li></ul>
     <ul class="qd low f" data-f="4"><li>לכבות חיבורים בכל שיחה</li><li>לקצץ skills רק כדי לחסוך</li></ul>
